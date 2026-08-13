@@ -1,0 +1,6 @@
+{
+  "name": "Gulshan Factory",
+  "description": "Gulshan Factory order entry, shop stock tracking, real-time sales dashboard, and daily delivery reports for 8 bakery shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
